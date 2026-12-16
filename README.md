@@ -1,5 +1,4 @@
-# AI-Powered Interview Guidance System
-
+# Interview Guidance System
 ## Project Description
 The AI-Powered Interview Guidance System is a web-based application designed to help students practice interview skills. It generates technical interview questions, captures answers through voice input, and evaluates responses based on communication, fluency, confidence, and relevance.
 

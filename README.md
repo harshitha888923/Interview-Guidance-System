@@ -84,5 +84,3 @@ AI-Interview-Guidance-System/
 - Improved Speech and Fluency Analysis
 - Personalized Interview Recommendations
 
-## Author
-Developed as an academic project to help students improve their interview preparation and communication skills.
